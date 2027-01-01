@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="宗的小屋">
+  <defs>
+    <linearGradient id="fc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d1f26"/>
+      <stop offset="1" stop-color="#0b0c0f"/>
+    </linearGradient>
+    <linearGradient id="fc-rim" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#495266"/>
+      <stop offset="1" stop-color="#222733"/>
+    </linearGradient>
+    <linearGradient id="fc-chev" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#a9cdff"/>
+      <stop offset="0.55" stop-color="#76a8ff"/>
+      <stop offset="1" stop-color="#4f8cff"/>
+    </linearGradient>
+    <linearGradient id="fc-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0668E1"/>
+      <stop offset="1" stop-color="#3c96ff"/>
+    </linearGradient>
+    <radialGradient id="fc-halo" cx="0.42" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#76a8ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#76a8ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="fc-clip">
+      <rect x="1.5" y="1.5" width="61" height="61" rx="15"/>
+    </clipPath>
+    <filter id="fc-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+
+  <!-- Dark herdr window tile -->
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#fc-bg)"/>
+  <g clip-path="url(#fc-clip)">
+    <circle cx="27" cy="32" r="28" fill="url(#fc-halo)"/>
+    <!-- Top hairline sheen -->
+    <path d="M13 3.2 H51" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Muse-inspired dot matrix (dim unlit pixels in negative space) -->
+    <g fill="#2b3240">
+      <circle cx="18" cy="16" r="1.9"/>
+      <circle cx="32" cy="14" r="1.7"/>
+      <circle cx="46" cy="16" r="1.9"/>
+      <circle cx="48" cy="32" r="1.9"/>
+    </g>
+
+    <!-- Soft blue ambient glow of the prompt -->
+    <g opacity="0.34" filter="url(#fc-glow)">
+      <path d="M16 20 L30 32 L16 44" fill="none" stroke="#76a8ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="38" y="40.25" width="14" height="7.75" rx="3.875" fill="#0668E1"/>
+    </g>
+
+    <!-- Lit terminal prompt: > in herdr light blue, _ in Meta blue -->
+    <path d="M16 20 L30 32 L16 44" fill="none" stroke="url(#fc-chev)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="38" y="40.25" width="14" height="7.75" rx="3.875" fill="url(#fc-bar)"/>
+  </g>
+
+  <!-- Crisp dark rim -->
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="none" stroke="url(#fc-rim)" stroke-width="2"/>
+</svg>

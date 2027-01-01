@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>How to Use This Blog</title>
+    <url>/2027/01/01/welcome-en/</url>
+    <content><![CDATA[Welcome to Your New BlogThis blog is built with Hexo + Butterfly theme. Get started in 3 steps:
+1. Run locallynpx hexo server
+
+Open http://localhost:4000 in your browser.
+2. Write your first postnpx hexo new &quot;My First Post&quot;
+
+Edit source/_posts/My-First-Post.md.
+3. DeploySee the Vercel &#x2F; Tencent CloudBase &#x2F; GitHub Pages section in README.md.
+Common commands
+
+
+Command
+Description
+
+
+
+npx hexo new &quot;title&quot;
+Create new post
+
+
+npx hexo generate
+Generate static files
+
+
+npx hexo server
+Start local server
+
+
+npx hexo deploy
+Deploy (configure deploy first)
+
+
+npx hexo clean
+Clean cache
+
+
+Writing tips
+Frontmatter in YAML format: title &#x2F; date &#x2F; tags &#x2F; categories
+Put images in a same-named asset folder (enable post_asset_folder: true in _config.yml)
+Tags and categories auto-generate archive pages
+
+
+For more, see Hexo docs.
+]]></content>
+      <categories>
+        <category>入门</category>
+      </categories>
+      <tags>
+        <tag>guide</tag>
+        <tag>getting-started</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>博客使用指南</title>
+    <url>/2027/01/01/welcome-zh/</url>
+    <content><![CDATA[
+English version →
+
+欢迎来到你的新博客这个博客基于 Hexo + Butterfly 主题 搭建。下面 3 步开始用：
+1. 本地预览npx hexo server
+
+浏览器打开 http://localhost:4000
+2. 写第一篇文章npx hexo new &quot;我的第一篇博客&quot;
+
+在 source/_posts/我的第一篇博客.md 写正文。
+3. 部署上线参考 README.md 里的 Vercel &#x2F; 腾讯云 CloudBase &#x2F; GitHub Pages 步骤。
+常用命令速查
+
+
+命令
+作用
+
+
+
+npx hexo new &quot;标题&quot;
+新建文章
+
+
+npx hexo generate
+生成静态文件
+
+
+npx hexo server
+启动本地预览
+
+
+npx hexo deploy
+部署（需先配 deploy 字段）
+
+
+npx hexo clean
+清理缓存
+
+
+写文章小贴士
+frontmatter 用 YAML 格式：title &#x2F; date &#x2F; tags &#x2F; categories
+图片放在同名的资源文件夹里（需 _config.yml 开启 post_asset_folder: true）
+标签和分类会自动生成归档页
+
+
+如有问题，查看 Hexo 官方文档。
+]]></content>
+      <categories>
+        <category>入门</category>
+      </categories>
+      <tags>
+        <tag>guide</tag>
+        <tag>getting-started</tag>
+      </tags>
+  </entry>
+</search>
