@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>How to Use This Blog</title>
+    <url>/2027/01/01/welcome-en/</url>
+    <content><![CDATA[Welcome to Your New BlogThis blog is built with Hexo + Butterfly theme. Get started in 3 steps:
+1. Run locallynpx hexo server
+
+Open http://localhost:4000 in your browser.
+2. Write your first postnpx hexo new &quot;My First Post&quot;
+
+Edit source/_posts/My-First-Post.md.
+3. DeploySee the Vercel &#x2F; Tencent CloudBase &#x2F; GitHub Pages section in README.md.
+Common commands
+
+
+Command
+Description
+
+
+
+npx hexo new &quot;title&quot;
+Create new post
+
+
+npx hexo generate
+Generate static files
+
+
+npx hexo server
+Start local server
+
+
+npx hexo deploy
+Deploy (configure deploy first)
+
+
+npx hexo clean
+Clean cache
+
+
+Writing tips
+Frontmatter in YAML format: title &#x2F; date &#x2F; tags &#x2F; categories
+Put images in a same-named asset folder (enable post_asset_folder: true in _config.yml)
+Tags and categories auto-generate archive pages
+
+
+For more, see Hexo docs.
+]]></content>
+      <categories>
+        <category>入门</category>
+      </categories>
+      <tags>
+        <tag>guide</tag>
+        <tag>getting-started</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>博客使用指南</title>
     <url>/2027/01/01/welcome-zh/</url>
     <content><![CDATA[
@@ -49,61 +104,6 @@ frontmatter 用 YAML 格式：title &#x2F; date &#x2F; tags &#x2F; categories
 
 
 如有问题，查看 Hexo 官方文档。
-]]></content>
-      <categories>
-        <category>入门</category>
-      </categories>
-      <tags>
-        <tag>guide</tag>
-        <tag>getting-started</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>How to Use This Blog</title>
-    <url>/2027/01/01/welcome-en/</url>
-    <content><![CDATA[Welcome to Your New BlogThis blog is built with Hexo + Butterfly theme. Get started in 3 steps:
-1. Run locallynpx hexo server
-
-Open http://localhost:4000 in your browser.
-2. Write your first postnpx hexo new &quot;My First Post&quot;
-
-Edit source/_posts/My-First-Post.md.
-3. DeploySee the Vercel &#x2F; Tencent CloudBase &#x2F; GitHub Pages section in README.md.
-Common commands
-
-
-Command
-Description
-
-
-
-npx hexo new &quot;title&quot;
-Create new post
-
-
-npx hexo generate
-Generate static files
-
-
-npx hexo server
-Start local server
-
-
-npx hexo deploy
-Deploy (configure deploy first)
-
-
-npx hexo clean
-Clean cache
-
-
-Writing tips
-Frontmatter in YAML format: title &#x2F; date &#x2F; tags &#x2F; categories
-Put images in a same-named asset folder (enable post_asset_folder: true in _config.yml)
-Tags and categories auto-generate archive pages
-
-
-For more, see Hexo docs.
 ]]></content>
       <categories>
         <category>入门</category>
